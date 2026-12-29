@@ -1,0 +1,35 @@
+body{
+        background-image: url('YashodaWEB/image/html.jpg');
+
+}
+header{
+    background-color: lightblue;
+    color: brown;
+    font-family:  'Times New Roman', Times, serif;
+}
+#pg{
+    color: brown;
+    font-size: 35px;
+}
+main{
+    background-color: red;
+}
+.ph{
+    color: yellow;
+    font-size: 45;
+}
+footer{
+    background-color: burlywood;
+}
+form{
+    background-color:red;
+    background-repeat:repeat-y;
+}
+p{
+    padding: 50px;
+    width: 40%;
+    margin: 100px;
+    width: 60%;
+    color: rosybrown;
+    background-color: blueviolet;
+}
